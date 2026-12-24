@@ -1,0 +1,8 @@
+{
+  "note": "Harmless training fixtures only. Reserved example.invalid and documentation IP ranges are not live threat intelligence.",
+  "records": [
+    {"url": "https://help-account-verify.example.invalid/signin", "label": "training_suspicious", "source": "synthetic_fixture", "why": "Reserved domain and account-lure terms"},
+    {"url": "https://example.com/about", "label": "training_ordinary_looking", "source": "synthetic_fixture", "why": "Ordinary-looking example URL; not a claim that a URL is safe"},
+    {"url": "http://192.0.2.4/secure/login", "label": "training_suspicious", "source": "synthetic_fixture", "why": "Documentation IP address and lure terms"}
+  ]
+}

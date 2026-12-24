@@ -1,0 +1,22 @@
+{
+  "dataset": "UCI PhiUSIIL Phishing URL (Website), URL text only",
+  "dataset_url": "https://archive.ics.uci.edu/dataset/967/phiusiil+phishing+url+dataset",
+  "dataset_license": "CC BY 4.0",
+  "source_rows_after_dedup": 235370,
+  "train_rows": 189314,
+  "test_rows": 46056,
+  "split": "80/20 by registrable-domain approximation (SHA-256 bucket); no grouped domain appears in both sets",
+  "label_mapping": "UCI 0=phishing, 1=legitimate",
+  "model": "Multinomial character n-gram Naive Bayes, n=2..5, min document frequency 10, max vocabulary 18,000, Laplace alpha 0.5",
+  "threshold": "log phishing odds >= 0",
+  "tp_phishing": 19257,
+  "fp_phishing": 5,
+  "tn_legitimate": 26680,
+  "fn_phishing": 114,
+  "accuracy": 0.9974161889873198,
+  "precision_phishing": 0.999740421555394,
+  "recall_phishing": 0.994114914046771,
+  "specificity_legitimate": 0.9998126288176878,
+  "conflicting_urls_removed": 0,
+  "caveat": "Held-out result on this dataset only; URL-only model, not live reputation. Scores can shift on new data and are not a safety guarantee."
+}
